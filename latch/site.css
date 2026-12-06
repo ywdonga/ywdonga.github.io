@@ -1,0 +1,18 @@
+:root{color-scheme:light dark;--bg:#f7f8f6;--text:#172a24;--accent:#0a5944;--muted:#465d53;--rule:#c8d4cd}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+body{background:var(--bg);color:var(--text);font:1.05rem/1.65 system-ui,-apple-system,BlinkMacSystemFont,sans-serif;margin:0;overflow-wrap:break-word}
+header,main,footer{max-width:48rem;margin:auto;padding:1.35rem clamp(1.2rem,5vw,2.8rem)}
+header,footer{border-bottom:1px solid var(--rule)}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{font-size:1.35rem;font-weight:760;letter-spacing:-.025em}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+section+section{border-top:1px solid var(--rule);margin-top:3rem;padding-top:1.6rem}
+h1,h2{line-height:1.22;letter-spacing:-.025em;text-wrap:balance}
+h1,.title{font-size:clamp(2rem,6vw,3.4rem);margin:1.3rem 0 .7rem}
+h2,h3{font-size:1.19rem;margin:1.7rem 0 .25rem}
+p{margin:.36rem 0 1rem}.meta,footer{color:var(--muted);font-size:.92rem}
+footer{border-top:1px solid var(--rule);border-bottom:0}
+@media(prefers-color-scheme:dark){:root{--bg:#111b18;--text:#e4eee7;--accent:#86dfb9;--muted:#b3c6bb;--rule:#354a40}}
